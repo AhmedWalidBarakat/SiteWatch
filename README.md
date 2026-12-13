@@ -10,6 +10,8 @@
 
 ![SiteWatch screenshot](assets/screenshot.png)
 
+**[▶ Watch the demo video](https://ahmedwalidbarakat.github.io/Portfolio-Ahmed/sitewatch-demo.mp4)**: two construction-site photos checked for hard hats and hi-vis vests, with each worker marked compliant or flagged.
+
 ## What it does
 
 SiteWatch scans a photo, finds every person in it, and checks whether each one is wearing a hard hat and a high-visibility vest, flagging exactly who is and isn't compliant. This is the class of problem behind real industrial safety-monitoring systems: organizations that operate job sites or facilities at scale, such as construction, energy, utilities, or manufacturing, use automated PPE compliance checks like this to catch violations that a supervisor walking the floor could easily miss.
