@@ -1,12 +1,12 @@
-# 🦺 SiteWatch
+# SiteWatch
 
 **A computer vision safety compliance monitor. Detects people in a photo and flags whether each is wearing a hard hat and high-visibility vest.**
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-person%20detection-00FFFF)
-![OpenCV](https://img.shields.io/badge/OpenCV-image%20processing-5C3EE8?logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white&style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-person%20detection-00FFFF?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-image%20processing-5C3EE8?logo=opencv&logoColor=white&style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white&style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
 ![SiteWatch screenshot](assets/screenshot.png)
 
